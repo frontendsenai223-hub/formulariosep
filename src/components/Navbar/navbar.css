@@ -1,0 +1,82 @@
+.navbar {
+    background-color: #4F46E5; /* Cor primária */
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* Logo */
+  .logo {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  /* Botão hamburguer moderno */
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 30px;
+    height: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+  }
+  
+  .menu-toggle .bar {
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+    border-radius: 3px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+  /* Links de navegação */
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #E0E7FF; /* tom claro do azul para hover */
+  }
+  
+  /*hero*/
+  
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 4rem 2rem;
+    background-color: #F9FAFB;
+  }
+  
+  .hero-texto {
+    flex: 1;
+    max-width: 500px;
+  }
+  
+  .hero-texto h1 {
+    font-size: 2.5rem;
+    color: #111827;
+    margin-bottom: 1rem;
+  }
+  
+  .hero-texto p {
+    font-size: 1.125rem;
+    color: #6B7280;
+    margin-bottom: 2rem;
+  }
